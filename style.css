@@ -63,3 +63,13 @@ img { max-width:100%; display:block }
   align-items: ________;
   justify-content: ________;
 }
+.page-hero { background:var(--vinho-mid); padding:60px 24px; border-bottom:1px solid var(--borda) }
+.page-hero h1 { font-size:2.4rem; color:var(--dourado); margin-bottom:10px }
+.page-hero p { color:var(--cinza) }
+.tipos-eventos { padding:80px 24px; background:var(--vinho-mid) }
+.tipos-eventos h2 { text-align:center; font-size:2rem; color:var(--dourado); margin-bottom:40px }
+.evento-card { background:var(--vinho); border:1px solid var(--borda); border-radius:var(--raio); padding:32px 24px; text-align:center; transition:var(--trans) }
+.evento-card:hover { border-color:var(--dourado); transform:translateY(-4px) }
+.evento-icon { font-size:2.5rem; display:block; margin-bottom:14px }
+.evento-card h3 { color:var(--dourado); margin-bottom:10px }
+.evento-card p { color:var(--cinza); font-size:.88rem; line-height:1.6 }
