@@ -73,3 +73,18 @@ img { max-width:100%; display:block }
 .evento-icon { font-size:2.5rem; display:block; margin-bottom:14px }
 .evento-card h3 { color:var(--dourado); margin-bottom:10px }
 .evento-card p { color:var(--cinza); font-size:.88rem; line-height:1.6 }
+.info-item { display:flex; gap:14px; margin-bottom:24px; align-items:flex-start }
+.info-item span { font-size:1.5rem; flex-shrink:0; margin-top:2px }
+.info-item h3 { color:var(--dourado); font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; margin-bottom:4px }
+.info-item p { color:var(--cinza); font-size:.88rem; line-height:1.6 }
+.mapa { width:100%; height:220px; border:1px solid var(--borda); border-radius:var(--raio); margin-top:24px }
+label { display:block; color:var(--cinza); font-size:.8rem; text-transform:uppercase; letter-spacing:.07em; margin-bottom:6px }
+input:focus,select:focus,textarea:focus { outline:none; border-color:var(--dourado); box-shadow:0 0 0 3px rgba(212,170,112,.12) }
+textarea { resize:vertical; min-height:100px }
+select option { background:var(--vinho-mid) }
+.form-group { margin-bottom:18px }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px }
+button[type=submit] { width:100%; border:none; cursor:pointer; font-size:1rem; letter-spacing:.05em }
+@media(max-width:900px){.contato-grid{grid-template-columns:1fr}}
+@media(max-width:768px){.site-header .container{flex-direction:column;gap:12px;text-align:center}.main-nav{flex-wrap:wrap;justify-content:center;gap:12px}.hero{padding:60px 24px}.form-row{grid-template-columns:1fr}.pratos-grid,.eventos-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.footer-grid{grid-template-columns:1fr}}
